@@ -1,0 +1,16 @@
+numpy
+pandas
+scipy
+scikit-learn>=1.3
+imbalanced-learn
+xgboost
+lightgbm
+optuna
+matplotlib
+seaborn
+statsmodels
+shap
+lime
+# TabNet (optional; needed only for the TabNet and Blending+TabNet models)
+torch
+pytorch-tabnet
