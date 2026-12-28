@@ -1,6 +1,6 @@
 # liver-disease-ml
 
-Code for *An Interpretable Ensemble Machine Learning Pipeline for Liver Disease: Survival Prognosis in Cirrhosis and Diagnosis from Routine Laboratory Data* (SAUCIS).
+Code for *An Interpretable Ensemble Machine Learning Pipeline for Liver Disease Prediction: Prognosis and Diagnosis* (SAUCIS).
 
 ## Data (put in `./data/`, or set `LIVER_DATA_DIR`)
 | File | Cohort | Format |
